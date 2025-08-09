@@ -1,0 +1,13 @@
+@import "veriables";
+
+body {
+  background-color: $bg-color;
+}
+
+h3 {
+  font-size: $text-3xl;
+}
+
+h4, h5, h6 {
+  font-weight: 600;
+}
