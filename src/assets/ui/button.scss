@@ -1,0 +1,13 @@
+@import "../veriables";
+
+button {
+  width: fit-content;
+  min-height: 36px;
+  
+  &[variant] {
+
+  }
+  &[size="full"] {
+    width: 100%;
+  }
+}
